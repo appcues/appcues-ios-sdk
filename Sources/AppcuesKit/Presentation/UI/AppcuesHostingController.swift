@@ -19,9 +19,14 @@ internal class AppcuesHostingController<Content: View>: UIHostingController<Cont
     // This will be overridden to false for content that does not determine size, such as background content.
     var updatesPreferredContentSize = true
 
+    private var lastLaidOutSize: CGSize?
+
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
-        view.setNeedsUpdateConstraints()
+        if view.frame.size != lastLaidOutSize {
+            lastLaidOutSize = view.frame.size
+            view.setNeedsUpdateConstraints()
+        }
         preferredContentSize = view.frame.size
     }
 }
