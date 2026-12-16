@@ -1,6 +1,6 @@
 PODS:
-  - Appcues (5.0.0)
-  - AppcuesNotificationService (5.0.0)
+  - Appcues (5.0.4)
+  - AppcuesNotificationService (5.0.4)
 
 DEPENDENCIES:
   - Appcues (from `../../Appcues.podspec`)
@@ -13,9 +13,9 @@ EXTERNAL SOURCES:
     :path: "../../AppcuesNotificationService.podspec"
 
 SPEC CHECKSUMS:
-  Appcues: d04033bf9e6a6f9803a2f6e466f0a433010a1a87
-  AppcuesNotificationService: 84358bc93e1c12a67592cbcd73d0fa1599d51b57
+  Appcues: 3c3b32d247a0d8645e596dcf536bf21b3c9de882
+  AppcuesNotificationService: 04461e34ca4be8323f3d62358631e2654354c81b
 
-PODFILE CHECKSUM: 24c643e3c9c013c74f5d561608aa37768cb0c43e
+PODFILE CHECKSUM: a7f4e7f2814d22e8d5f74d59441acaf6191e5825
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
