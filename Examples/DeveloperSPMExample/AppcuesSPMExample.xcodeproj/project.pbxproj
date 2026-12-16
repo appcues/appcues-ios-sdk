@@ -111,6 +111,8 @@
 			isa = PBXGroup;
 			children = (
 				8C2264C89F22EF422DA5A775 /* Fonts */,
+				ED2A2106A39811D89703AE5F /* LaunchScreen.storyboard */,
+				8757BA449145145EAF8FE061 /* Main.storyboard */,
 				7A540BC606C8E2160FB2B489 /* AppDelegate.swift */,
 				7203E757C2C6EA5D37C5E443 /* Assets.xcassets */,
 				91C043606EC23556B49010D3 /* DeepLinkNavigator.swift */,
@@ -119,9 +121,7 @@
 				AF7C790690C785694C7F24F8 /* EventsViewController.swift */,
 				87C55D469D39EFF3296C5387 /* GroupViewController.swift */,
 				476767533B954304A7121A53 /* Info.plist */,
-				ED2A2106A39811D89703AE5F /* LaunchScreen.storyboard */,
 				9A1AE834DEFD8BD28E3A26E8 /* LiveStreamViewController.swift */,
-				8757BA449145145EAF8FE061 /* Main.storyboard */,
 				723869D8744D77D8EC9B55F1 /* ProfileViewController.swift */,
 				6901798B6E99F34ACF2F707B /* SceneDelegate.swift */,
 				8F2DFA61ED06BF8D237F254A /* ScrollingTableViewController.swift */,
@@ -161,10 +161,11 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
 			};
 			buildConfigurationList = 3307568C9084A060E694F2E4 /* Build configuration list for PBXProject "AppcuesSPMExample" */;
-			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -179,6 +180,7 @@
 				F95E3E563418244E3D063AA9 /* XCLocalSwiftPackageReference "../.." */,
 			);
 			preferredProjectObjectVersion = 77;
+			productRefGroup = 6283B2366C6B51F12F0C24D5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -323,7 +325,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -417,7 +419,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";

@@ -3,7 +3,7 @@ options:
   defaultConfig: Release
   bundleIdPrefix: com.appcues
   deploymentTarget:
-    iOS: 13.0
+    iOS: 15.0
   postGenCommand: pod install
   groupSortPosition: top
 schemes:

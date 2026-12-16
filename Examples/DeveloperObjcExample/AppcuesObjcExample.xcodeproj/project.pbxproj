@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 51;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -80,6 +80,8 @@
 			isa = PBXGroup;
 			children = (
 				ECAAAD2BFDFFB93327568A77 /* Fonts */,
+				AB61D35875DB5D89CBD18645 /* LaunchScreen.storyboard */,
+				58CEEA0CBA701B1B92075AD8 /* Main.storyboard */,
 				05A165F3F49FD60A496B523C /* Appcues+Shared.h */,
 				BFDF74295ADF0277677F90FB /* Appcues+Shared.m */,
 				C02E22B1E3A3B3E2F3855199 /* AppDelegate.h */,
@@ -90,9 +92,7 @@
 				195DE24D7CCC9B0A5C1D23B1 /* GroupViewController.h */,
 				D5FB28538CB1B654C1E40937 /* GroupViewController.m */,
 				2FB94EF55B0106BBAEDBCFD7 /* Info.plist */,
-				AB61D35875DB5D89CBD18645 /* LaunchScreen.storyboard */,
 				BFE701B300E6879A39999CF8 /* main.m */,
-				58CEEA0CBA701B1B92075AD8 /* Main.storyboard */,
 				16E0F898456C0A59D85CC2BA /* ProfileViewController.h */,
 				DD1507C3BB6F4D8A31BC62AF /* ProfileViewController.m */,
 				AD83E7538C9C9D5EA7F605A1 /* SceneDelegate.h */,
@@ -129,7 +129,7 @@
 				89CBB00052D58736B07A8E1B /* appcues-ios-sdk */,
 			);
 			name = Packages;
-			sourceTree = SOURCE_ROOT;
+			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
@@ -160,12 +160,12 @@
 		5518F5DB106CE2C272E29316 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 1200;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 				};
 			};
 			buildConfigurationList = 8AE2F8C4AF6DE17329F9B4AE /* Build configuration list for PBXProject "AppcuesObjcExample" */;
-			compatibilityVersion = "Xcode 11.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -173,6 +173,12 @@
 				en,
 			);
 			mainGroup = 00F5ED1B79E6FEC6E185825F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				ED5A6FAFBCEF18268170AB6B /* XCLocalSwiftPackageReference "../.." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 441B61342DC3B58C32DEBCF3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -299,7 +305,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -378,7 +384,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -412,6 +418,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		ED5A6FAFBCEF18268170AB6B /* XCLocalSwiftPackageReference "../.." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		AB11FB8A74EC717BF1DFB315 /* AppcuesKit */ = {
