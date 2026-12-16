@@ -45,13 +45,6 @@ commands:
     description: 'Checkout from git and install gem and mint dependencies'
     steps:
       - checkout
-      - run:
-          name: Select ruby version
-          command: |
-            rbenv versions
-            rbenv global 3.1.7
-            rbenv rehash
-            ruby -v
       - restore_cache:
           name: Restore gem cache
           key: 4-gems-{{ checksum "Gemfile.lock" }}
